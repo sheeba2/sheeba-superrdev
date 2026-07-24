@@ -1,4 +1,5 @@
-const API_BASE = '/api';
+//const API_BASE = '/api';
+const API_BASE='http://localhost:8080/api';
 
 export async function fetchTasks({ query = '', status = '', page = 1, pageSize = 10 }) {
   const params = new URLSearchParams();
